@@ -1,0 +1,35 @@
+.homeNav{
+    height: 7rem;
+    background-color:#00BFFF;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 1rem 4rem 1rem 4rem;
+}
+
+.navIcon{
+    width: 4.5rem;
+    height: 4.5rem;
+    transition: all .3s ease;
+}
+
+/* .menuRounded{
+    width: 4.5rem;
+    height: 4.5rem;
+}
+
+.house{
+     width: 4.5rem;
+    height: 4.5rem;
+    transition: all .4s ease;
+} */
+
+.navIcon:hover{
+    width: 4.8rem;
+    height: 4.8rem;
+}
+
+.navIcon:active{
+    fill: #008dbe;
+}
